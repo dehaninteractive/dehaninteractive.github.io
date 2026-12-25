@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="ikon.png">
+<title>Sarjana Muda Life Simulator</title>
+<meta name="description" content="Game simulasi kehidupan Indonesia dari Dehan Interactive: baru lulus, tinggal di kos, cari kerja, dan bangun hidupmu.">
+<style>
+/* Layout: surat resmi satu kolom dari studio kecil; ringkasan "sekilas" berupa tabel data di atas */
+:root{
+  --bg:#ffffff; --ink:#151716; --mut:#545a57; --line:#dfe3e1; --acc:#15803d; --soft:#f3f7f4;
+  --font:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121413;--ink:#e9ecea;--mut:#a7aeaa;--line:#2b302e;--acc:#4ade80;--soft:#1a1f1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121413;--ink:#e9ecea;--mut:#a7aeaa;--line:#2b302e;--acc:#4ade80;--soft:#1a1f1c;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--font);overflow-x:clip;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:0 auto;padding-block:clamp(28px,5vw,64px) 64px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 10px;font-weight:700;text-wrap:balance}
+h2{font-size:21px;line-height:1.25;margin:40px 0 10px;font-weight:700;text-wrap:balance}
+p,li{max-width:68ch}
+.meta{color:var(--mut);font-size:15px;margin:0 0 24px}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.scroll a{flex:none;font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.scroll a:hover,.scroll a:focus-visible{border-color:var(--acc);color:var(--acc);outline:none}
+a{color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.ring{background:var(--soft);border-left:4px solid var(--acc);padding:18px 20px;margin:24px 0}
+.ring p{margin:0}
+.tab{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:700;font-size:14px;color:var(--mut)}
+td:first-child{font-weight:500;width:32%}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+html{scroll-padding-top:20px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:400}}
+.atas{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-bottom:20px}.atas img{width:96px;height:96px;border-radius:22px}.atas h1{margin:0}.foto{width:100%;height:auto;border-radius:14px;margin:8px 0 20px;display:block}.unduh{display:inline-block;background:var(--acc);color:var(--bg);font-weight:700;text-decoration:none;border-radius:999px;padding:12px 24px}</style>
+</head>
+<body>
+<main>
+<div class="atas"><img src="ikon.png" alt=""><div><h1>Sarjana Muda Life Simulator</h1><p class="meta" style="margin:6px 0 0">Dehan Interactive</p></div></div>
+<img class="foto" src="foto.jpg" alt="Tampilan game Sarjana Muda Life Simulator">
+<p>Baru lulus, uang pas-pasan, tinggal di kos. Cari kerja, atur uang dan kebutuhan harian, berteman dengan warga sekitar, lalu wujudkan rumah sendiri di kota Rawadas.</p>
+<p><a class="unduh" href="https://play.google.com/store/apps/details?id=com.rawadasstudio.sarjanamuda">Unduh di Google Play</a></p>
+<h2>Masuk dengan Google Play Games</h2>
+<p>Mulai versi 1.1.0 di Android, pemain dapat memilih ikut peringkat kekayaan lewat Google Play Games. Game hanya memakai nama, avatar, dan skor peringkat Play Games. Fitur ini tidak wajib, dan game tetap bisa dimainkan tanpa akun.</p>
+<h2>Privasi</h2>
+<p><a href="privasi.html">Baca kebijakan privasi</a></p>
+<footer>© 2026 Dehan Interactive</footer>
+</main>
+</body>
+</html>
